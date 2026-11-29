@@ -35,9 +35,3 @@ His research combines economic modeling, econometric and time-series analysis, m
 He holds a dual degree comprising a Bachelor of Technology (Honours) in Computer Science Engineering and a Master of Business Administration, specializing in Finance and Information Technology, from Amity University, Noida. Since October 2023, he has pursued full-time independent research, authoring peer-reviewed journal articles, book chapters, and SSRN working papers, filing an international PCT patent application in decentralized identity, and serving as an active peer reviewer for international journals.
 
 ---
-
-### Academic Profiles
-
-- Google Scholar
-- SSRN
-- Download CV
