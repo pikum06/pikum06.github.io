@@ -1,13 +1,12 @@
 ---
 layout: page
-title: submenus
+title: Research
 nav: true
-nav_order: 8
+nav_order: 1
 dropdown: true
 children:
-  - title: bookshelf
-    permalink: /books/
-  - title: divider
-  - title: blog
-    permalink: /blog/
+  - title: Working Papers
+    permalink: /working-papers/
+  - title: Publications
+    permalink: /Publications/
 ---
