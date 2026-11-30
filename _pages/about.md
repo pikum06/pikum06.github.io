@@ -35,3 +35,27 @@ His research combines economic modeling, econometric and time-series analysis, m
 He holds a dual degree comprising a Bachelor of Technology (Honours) in Computer Science Engineering and a Master of Business Administration, specializing in Finance and Information Technology, from Amity University, Noida. Since October 2023, he has pursued full-time independent research, authoring peer-reviewed journal articles, book chapters, and SSRN working papers, filing an international PCT patent application in decentralized identity, and serving as an active peer reviewer for international journals.
 
 ---
+
+
+## Research Interests
+
+### Financial Markets & Market Microstructure
+
+Financial market microstructure, investor behavior, behavioral finance, market risk, volatility and asset-price dynamics.
+
+### Household Finance & Real Estate Economics
+
+Mortgage finance, default risk, mortgage option exercise, housing-market dynamics, price transparency and digital search frictions.
+
+### Digital Finance & Decentralized Finance
+
+Financial technology, digital payments, cryptocurrency, blockchain-based financial systems, decentralized finance and protocol stability.
+
+### Healthcare Economics & Finance
+
+Health insurance, healthcare incentives, value-based pricing, precision capitation, payment mechanisms and resource allocation.
+
+### Computational Finance, Econometrics & Machine Learning
+
+Quantitative modeling, GARCH and time-series analysis, statistical methods, machine learning and computational approaches to financial and economic systems.
+
