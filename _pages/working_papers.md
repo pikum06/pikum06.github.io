@@ -132,9 +132,9 @@ Evaluated strictly on unseen test data, the pipeline achieves Precision = 87.18,
 
 ---
 
-## 4. Blockchain, Digital Identity, and Cryptographic Systems
+## D. Blockchain, Digital Identity, and Cryptographic Systems
 
-### Deterministic Cross-Chain Key Derivation via Hardware-Enclosed Biometric Salting and Risk-Adaptive Execution Gates
+### 11. Deterministic Cross-Chain Key Derivation via Hardware-Enclosed Biometric Salting and Risk-Adaptive Execution Gates
 
 **Status:** Working Paper | Associated International Patent Application  
 **Available at:** [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7273698) | [GitHub Repository](https://github.com/pikum06/biometric-did-engine)  
@@ -144,8 +144,8 @@ Evaluated strictly on unseen test data, the pipeline achieves Precision = 87.18,
 
 Public blockchain ledgers face systemic vulnerabilities stemming from address clustering, seed-phrase single points of failure, and Sybil manipulation across decentralized governance and quadratic funding protocols. Existing decentralized identity (DID) solutions either rely on centralized identity providers or require on-chain storage of sensitive identity zero-knowledge proofs (ZKPs), leaving user transaction graphs vulnerable to cross-chain linkability.
 
-This paper presents a non-custodial, air-gapped cryptographic identity engine that binds physical human biology to multi-chain address derivation without storing raw biometric templates on-chain or centralizing trust. Operating entirely inside a localized hardware Trusted Execution Environment (TEE), our protocol executes an HMAC-SHA256 salting loop combining raw biometric feature vectors ($\vec{B}$) with factory-fused silicon identifiers ($\device\_uid$). The engine derives un-linkable, deterministic master seeds across SECP256k1 (EVM, Bitcoin) and Ed25519 (Solana, Sui) curves.
+This paper presents a non-custodial, air-gapped cryptographic identity engine that binds physical human biology to multi-chain address derivation without storing raw biometric templates on-chain or centralizing trust. Operating entirely inside a localized hardware Trusted Execution Environment (TEE), our protocol executes an HMAC-SHA256 salting loop combining raw biometric feature vectors $\(\vec{B}$) with factory-fused silicon identifiers $\(\device\_uid$). The engine derives un-linkable, deterministic master seeds across SECP256k1 (EVM, Bitcoin) and Ed25519 (Solana, Sui) curves.
 
-Furthermore, we integrate a 30-dimensional interaction telemetry model that computes an adaptive risk score ($\T_{risk}$). When ($\T_{risk} \geq 0.30$), the system enforces a localized computer vision step-up challenge ($\FaceNet \(D_{cosine}<0.60$)) within the enclave, emitting ephemeral 16-character SHA-256 session tokens for smart contract verification (biometric-did-evm). Formal proofs demonstrate zero on-chain template leakage and computational un-linkability across multi-chain address spaces.
+Furthermore, we integrate a 30-dimensional interaction telemetry model that computes an adaptive risk score $\(\T_{risk}$). When $\(\T_{risk} \geq 0.30$), the system enforces a localized computer vision step-up challenge $\(\FaceNet \(D_{cosine}<0.60$)) within the enclave, emitting ephemeral 16-character SHA-256 session tokens for smart contract verification (biometric-did-evm). Formal proofs demonstrate zero on-chain template leakage and computational un-linkability across multi-chain address spaces.
 
 ---
