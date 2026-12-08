@@ -17,7 +17,7 @@ nav: false
 
 **Abstract**
 
-Traditional contingent-claims models of mortgage valuation treat household inertia, search frictions, and transaction costs as static parameters. However, the rapid proliferation of property technology (PropTech) platforms and continuous Automated Valuation Models (AVMs) has fundamentally restructured the information topology of residential housing markets. This paper develops a dynamic, continuous-time structural model of mortgage default and prepayment that explicitly incorporates platform-driven valuation transparency (\(\theta^{AVM}\)) and rental market search efficiency (\(\theta^{search}\)). We prove that digital aggregators systematically compress the household inaction region (hysteresis band) by reducing price monitoring costs and relocation transaction frictions. Consequently, threshold boundaries for both prepayment and strategic default sharpen, increasing the velocity and elasticity of default responses to negative equity shocks. Expanding the framework, we outline macroprudential implications for mortgage-backed securities (MBS) pricing and propose an empirical research agenda for testing platform-mediated credit contagion.
+Traditional contingent-claims models of mortgage valuation treat household inertia, search frictions, and transaction costs as static parameters. However, the rapid proliferation of property technology (PropTech) platforms and continuous Automated Valuation Models (AVMs) has fundamentally restructured the information topology of residential housing markets. This paper develops a dynamic, continuous-time structural model of mortgage default and prepayment that explicitly incorporates platform-driven valuation transparency \(\theta^{AVM}\) and rental market search efficiency \(\theta^{search}\). We prove that digital aggregators systematically compress the household inaction region (hysteresis band) by reducing price monitoring costs and relocation transaction frictions. Consequently, threshold boundaries for both prepayment and strategic default sharpen, increasing the velocity and elasticity of default responses to negative equity shocks. Expanding the framework, we outline macroprudential implications for mortgage-backed securities (MBS) pricing and propose an empirical research agenda for testing platform-mediated credit contagion.
 
 ---
 
@@ -85,7 +85,7 @@ Experimental evidence on diagnosis-contingent healthcare contracts shows that co
 ### 7. Strategic Obfuscation and Socioeconomic Inequality in Health Insurance: A Behavioral Industrial Organization Framework
 
 **Status:** Under Review at the Munich Personal RePEc Archive (MPRA)  
-**Link:** MPRA submission (not publicly available)
+**Link:** MPRA submission (Under Review)
 
 **Abstract**
 
