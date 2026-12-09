@@ -6,8 +6,6 @@ description: Working papers in financial economics, applied economics, and quant
 nav: false
 ---
 
-# Working Papers
-
 ## A. Financial Economics & Household Finance
 
 ### 1. Digital Frictions, Price Transparency, and Mortgage Option Exercise: A Structural Default Framework
@@ -28,7 +26,7 @@ Traditional contingent-claims models of mortgage valuation treat household inert
 
 **Abstract**
 
-Traditional banking systems rely on severely lagged indicators – such as 30-, 60-, or 90-day delinquency reports – to monitor mortgage credit risk. However, financially distressed homeowners exhibit behavioral shifts in digital search behavior months before missing their first mortgage payment. This paper develops an empirical framework that constructs a real-time, high-frequency Platform Search Distress Index $\(S_{jt}$) by tracking normalized search ratios between low-cost rental platforms (e.g., Craigslist, Apartments.com) and home-buying platforms (e.g., Zillow). Using a Cox proportional hazard model combined with a panel fixed-effects predictive regression across U.S. zip codes, we demonstrate that a sustained spike in $\(S_{jt}$) leads official bank default servicing logs by 3 to 6 months. Furthermore, embedding digital search metrics alongside conventional Combined Loan-to-Value (CLTV) and Debt-to-Income (DTI) ratios significantly improves out-of-sample forecast accuracy for localized default waves. The framework provides central banks, bank supervisors, and mortgage-backed securities (MBS) investors with a real-time macroprudential risk dashboard.
+Traditional banking systems rely on severely lagged indicators – such as 30-, 60-, or 90-day delinquency reports – to monitor mortgage credit risk. However, financially distressed homeowners exhibit behavioral shifts in digital search behavior months before missing their first mortgage payment. This paper develops an empirical framework that constructs a real-time, high-frequency Platform Search Distress Index ($S_{jt}$) by tracking normalized search ratios between low-cost rental platforms (e.g., Craigslist, Apartments.com) and home-buying platforms (e.g., Zillow). Using a Cox proportional hazard model combined with a panel fixed-effects predictive regression across U.S. zip codes, we demonstrate that a sustained spike in ($S_{jt}$) leads official bank default servicing logs by 3 to 6 months. Furthermore, embedding digital search metrics alongside conventional Combined Loan-to-Value (CLTV) and Debt-to-Income (DTI) ratios significantly improves out-of-sample forecast accuracy for localized default waves. The framework provides central banks, bank supervisors, and mortgage-backed securities (MBS) investors with a real-time macroprudential risk dashboard.
 
 ---
 
