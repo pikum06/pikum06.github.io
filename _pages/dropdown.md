@@ -8,5 +8,5 @@ children:
   - title: Working Papers
     permalink: /working-papers/
   - title: Publications
-    permalink: /Publications/
+    permalink: /publications/
 ---
