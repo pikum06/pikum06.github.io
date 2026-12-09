@@ -12,19 +12,19 @@ nav: false
 
 <div class="publications">
 
-## Journal Articles
+<h2>Journal Articles</h2>
 
 {% bibliography --query @article %}
 
-## Conference Papers
+<h2>Conference Papers</h2>
 
 {% bibliography --query @inproceedings %}
 
-## Book Chapters
+<h2>Book Chapters</h2>
 
 {% bibliography --query @incollection %}
 
-## Manuscripts Under Review
+<h2>Manuscripts Under Review</h2>
 
 {% bibliography --query @unpublished[status=under-review] %}
 
