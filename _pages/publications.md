@@ -12,6 +12,8 @@ nav: false
 
 <div class="publications">
 
+<hr>
+
 <h2>Journal Articles</h2>
 
 {% bibliography --query @article %}
