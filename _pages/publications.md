@@ -20,12 +20,16 @@ nav: false
 
 {% bibliography --query @inproceedings %}
 
-<h2>Book Chapters</h2>
+## Book Chapters
 
 {% bibliography --query @incollection %}
 
-<h2>Manuscripts Under Review</h2>
+<hr>
+
+## Manuscripts Under Review
 
 {% bibliography --query @unpublished[status=under-review] %}
+
+<hr>
 
 </div>
