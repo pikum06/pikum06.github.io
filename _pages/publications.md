@@ -16,17 +16,21 @@ nav: false
 
 {% bibliography --query @article %}
 
+<hr>
+
 <h2>Conference Papers</h2>
 
 {% bibliography --query @inproceedings %}
 
-## Book Chapters
+<hr>
+
+<h2>Book Chapters </h2>
 
 {% bibliography --query @incollection %}
 
 <hr>
 
-## Manuscripts Under Review
+<h2>Manuscripts Under Review</h2>
 
 {% bibliography --query @unpublished[status=under-review] %}
 
