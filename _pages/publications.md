@@ -1,10 +1,12 @@
 
 ---
+
 layout: page
 permalink: /publications/
 title: Publications
 description: Peer-reviewed journal articles, conference papers, book chapters, and manuscripts under review.
 nav: false
+
 ---
 
 {% include bib_search.liquid %}
