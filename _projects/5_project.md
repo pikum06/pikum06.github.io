@@ -2,7 +2,7 @@
 layout: page
 title: Behavioral-Microstructure Matching Engine
 description: A computational framework integrating high-frequency market microstructure data with household demographic characteristics to examine heterogeneous risk preferences, match investor profiles with market conditions, and develop behaviorally informed risk-adjustment mechanisms.
-img: assets/img/1.jpg
+img: assets/img/mic.jpg
 importance: 1
 category: finance-econometrics
 ---
