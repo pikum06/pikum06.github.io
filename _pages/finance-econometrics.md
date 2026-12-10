@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Finance & Econometrics
-permalink: /finance_econometrics/
+permalink: /finance-econometrics/
 description: Research projects in financial economics, econometrics, quantitative finance, and market microstructure.
 nav: false
 ---
