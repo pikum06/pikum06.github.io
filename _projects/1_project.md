@@ -97,7 +97,8 @@ The proposed framework is organized into interconnected components covering beha
 
 The proof-of-concept application implements the following execution sequence:
 
-```flowchart TD
+```mermaid
+flowchart TD
     A([Transaction Initiated]) --> B[Behavioural Risk Assessment]
 
     B --> C{Risk Classification}
