@@ -6,7 +6,7 @@ nav_order: 2
 dropdown: true
 children:
   - title: Finance & Econometrics
-    permalink: /finance_econometrics/
+    permalink: /finance-econometrics/
   - title: Computational Research
     permalink: /computational-research/
 ---
