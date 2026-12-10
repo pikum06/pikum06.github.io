@@ -2,7 +2,7 @@
 layout: page
 title: Risk Adaptive Stablecoin Protocol (BVI Driven)
 description: A behavioral risk-adaptive stablecoin protocol using a Behavioral Volatility Index (BVI) to quantify market stress and dynamically adjust transaction fees, with back-testing against fixed-fee mechanisms under historical depegging scenarios.
-img: assets/img/3.jpg
+img: assets/img/bvi.jpg
 importance: 2
 category: computational-research
 giscus_comments: false
