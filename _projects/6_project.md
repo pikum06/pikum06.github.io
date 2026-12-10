@@ -1,10 +1,10 @@
 ---
 layout: page
-title: project 6
-description: a project with no image
+title: Hormone-Responsive Smart Portfolios (Biological Circuit Breaker)
+description: A physiology-informed portfolio risk-management framework that uses HRV-derived stress indicators to adjust portfolio leverage dynamically, translating changes in physiological states into adaptive capital allocation and defensive risk controls.
 img:
-importance: 4
-category: fun
+importance: 2
+category: finance-econometrics
 ---
 
 Every project has a beautiful feature showcase page.
