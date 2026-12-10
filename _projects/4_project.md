@@ -1,8 +1,8 @@
 ---
 layout: page
-title: GNN-Powered Smart Contract Auditor
+title: GNN-Powered Real-Time Smart Contract Auditor
 description: A prototype auditing framework for Solana smart contracts that converts compiled BPF bytecode into graph representations and explores Graph Neural Networks for automated assessment of potentially vulnerable contract structures.
-img:
+img: assets/img/gnn.jpg
 importance: 3
 category: computational-research
 ---
