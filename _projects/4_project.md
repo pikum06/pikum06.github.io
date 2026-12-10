@@ -1,10 +1,10 @@
 ---
 layout: page
-title: project 4
-description: another without an image
+title: GNN-Powered Smart Contract Auditor
+description: A prototype auditing framework for Solana smart contracts that converts compiled BPF bytecode into graph representations and explores Graph Neural Networks for automated assessment of potentially vulnerable contract structures.
 img:
 importance: 3
-category: finance-econometrics
+category: computational-research
 ---
 
 Every project has a beautiful feature showcase page.
