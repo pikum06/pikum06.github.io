@@ -1,11 +1,11 @@
 ---
 layout: page
-title: project 2
-description: a project with a background image and giscus comments
+title: Risk Adaptive Stablecoin Protocol (BVI Driven)
+description: A behavioral risk-adaptive stablecoin protocol using a Behavioral Volatility Index (BVI) to quantify market stress and dynamically adjust transaction fees, with back-testing against fixed-fee mechanisms under historical depegging scenarios.
 img: assets/img/3.jpg
-importance: 1
+importance: 2
 category: computational-research
-giscus_comments: true
+giscus_comments: false
 ---
 
 Every project has a beautiful feature showcase page.
