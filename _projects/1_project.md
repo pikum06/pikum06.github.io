@@ -95,37 +95,9 @@ This component demonstrates network connectivity and the integration point inten
 
 The proposed framework is organized into interconnected components covering behavioural risk assessment, biometric verification, cryptographic identity processing, and decentralized network integration.
 
-The proof-of-concept application implements the following execution sequence:
+The proof-of-concept application implements the following execution sequence: 
 
-```mermaid
-flowchart TD
-    A([Transaction Initiated]) --> B[Behavioural Risk Assessment]
-
-    B --> C{Risk Classification}
-
-    C -->|Low Risk| D[Provisional Transaction Approval]
-    C -->|Elevated Risk| E[Adaptive Biometric Challenge]
-
-    E --> F[Live Biometric Verification]
-    F --> G[Comparison with Enrolled Identity]
-
-    G --> H{Identity Match?}
-
-    H -->|No| I[Identity Mismatch]
-    I --> J[Verification Rejected]
-
-    H -->|Yes| K[Identity Confirmed]
-
-    K --> L[Privacy-Preserving Cryptographic Identity Association]
-
-    L --> M[Off-Chain Attestation]
-    M --> N[Decentralized Network Verification]
-
-    N --> O([Verification Outcome])
-
-    D --> P([Transaction Proceeds])
-    J --> Q([Transaction Held / Authorization Denied])
-```
+![System Architecture](assets/img/project_1/mermaid-diagram.png)
 
 ---
 
@@ -135,13 +107,13 @@ The proof of concept demonstrates the proposed framework through a series of app
 
 ### 5.1 System Initialization
 
-![System Initialization](https://github.com/pikum06/biometric-did-engine/blob/main/dashboard_outcomes/Picture1.png)
+![System Initialization](assets/img/project_1/Picture1.png)
 
 The application begins with an initialization interface that prepares the system for transaction assessment and subsequent identity verification. This establishes the operational starting point for the proof-of-concept demonstration.
 
 ### 5.2 Low-Risk Transaction: Pre-Approval
 
-![Low-Risk Approval](https://github.com/pikum06/biometric-did-engine/blob/main/dashboard_outcomes/Picture2.png)
+![Low-Risk Approval](assets/img/project_1/Picture2.png)
 
 In the low-risk scenario, the application classifies the transaction as suitable for provisional approval without initiating an additional biometric challenge.
 
@@ -149,7 +121,7 @@ This demonstrates the framework's risk-adaptive approach: routine transactions c
 
 ### 5.3 Elevated-Risk Transaction: Adaptive Verification
 
-![High-Risk Verification](https://github.com/pikum06/biometric-did-engine/blob/main/dashboard_outcomes/Picture3.png)
+![High-Risk Verification](assets/img/project_1/Picture3.png)
 
 In the elevated-risk scenario, the application initiates an additional biometric verification challenge.
 
@@ -165,7 +137,7 @@ This demonstrates the intended relationship between biometric identity verificat
 
 ### 5.5 Identity Mismatch and Rejection
 
-![Identity Mismatch](https://github.com/pikum06/biometric-did-engine/blob/main/dashboard_outcomes/Picture4.png)
+![Identity Mismatch](assets/img/project_1/Picture4.png)
 
 The mismatch scenario demonstrates the framework's ability to reject an unsuccessful biometric verification attempt.
 
