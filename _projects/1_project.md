@@ -8,74 +8,30 @@ category: computational-research
 related_publications: true
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+## Project Overview
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+Decentralized blockchain networks enable individuals to participate in financial ecosystems through pseudonymous wallet addresses. However, the absence of reliable human-level identity verification creates a fundamental challenge: a single individual can control multiple wallets, making it difficult to distinguish unique market participants from entities operating through several pseudonymous identities.
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+This identity fragmentation can complicate the measurement of market concentration, participant activity, and large-holder behaviour. For example, an individual controlling multiple wallets may appear as several independent market participants, potentially distorting empirical assessments of trading activity and market structure.
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
-</div>
+This project proposes a privacy-preserving Decentralized Identity (DID) framework that combines biometric-based human verification with cryptographic identity mechanisms. The proposed architecture aims to associate multiple blockchain wallet addresses with a unique, verified human identity through an off-chain identity layer, without publicly disclosing the individual's name or raw biometric information.
 
-You can also put regular text between your rows of images, even citations {% cite einstein1950meaning %}.
-Say you wanted to write a bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+The framework is designed to support identity association across decentralized ecosystems, including networks such as Bitcoin and Ethereum. Its underlying concept is to use a hardware-secured cryptographic representation of biometric information to establish human uniqueness while preserving the pseudonymous nature of blockchain participation.
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
+A proof of concept supports selected components of the proposed framework, including biometric verification and cryptographic identity mechanisms. The broader architecture remains a proposed design intended to explore how privacy-preserving identity resolution could improve the empirical measurement of decentralized market concentration, wallet ownership patterns, and whale behaviour.
 
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
+---
 
-{% raw %}
+## Research Objectives
 
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
+The project is guided by the following objectives:
 
-{% endraw %}
+1. **Establish Human-Level Identity Uniqueness:** Develop a framework for distinguishing unique human participants from multiple pseudonymous wallet addresses operating across decentralized networks.
+
+2. **Preserve Biometric Privacy:** Explore biometric-based identity verification using hardware-secured cryptographic representations, avoiding the public disclosure of raw biometric information or personally identifiable data.
+
+3. **Enable Cryptographic Identity Association:** Design cryptographic identity mechanisms that can associate multiple wallet addresses with a common verified human identity while preserving user pseudonymity.
+
+4. **Explore Cross-Chain Identity Resolution:** Develop an architectural approach for associating identities across blockchain ecosystems, including Bitcoin and Ethereum, without requiring users to disclose their real-world identities publicly.
+
+5. **Improve Decentralized Market Measurement:** Investigate how human-level identity resolution could support more accurate measurement of market concentration, participant distribution, and large-holder behavior in decentralized financial markets.
