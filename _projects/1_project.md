@@ -193,12 +193,14 @@ The project contributes a proposed framework and an integrated proof of concept 
 
 The principal contributions are:
 
-    6.1. **Risk-Adaptive Identity Verification:** A conditional authentication workflow that combines transaction-level behavioral risk scoring with biometric verification, introducing additional identity checks when the configured risk threshold is reached.
+6.1. **Risk-Adaptive Identity Verification:** A conditional authentication workflow that combines transaction-level behavioral risk scoring with biometric verification, introducing additional identity checks when the configured risk threshold is reached.
 
-    6.2. **Biometric Identity Processing:** Integration of CLAHE-based image normalization and FaceNet-derived facial embeddings for similarity-based identity verification.
+6.2. **Biometric Identity Processing:** Integration of CLAHE-based image normalization and FaceNet-derived facial embeddings for similarity-based identity verification.
 
-    6.3. **Purpose-Separated Cryptographic Identity Derivation:** A proof-of-concept HMAC-SHA256 mechanism that derives distinct outputs for Solana and EVM-compatible cryptographic domains from a common biometric-derived master salt.
+6.3. **Purpose-Separated Cryptographic Identity Derivation:** A proof-of-concept HMAC-SHA256 mechanism that derives distinct outputs for Solana and EVM-compatible cryptographic domains from a common biometric-derived master salt.
 
-     6.4. **Privacy-Preserving Attestation Workflow:** An interface for preparing biometric witness inputs and invoking an off-chain Noir/Nargo proving process, exploring the use of zero-knowledge techniques in decentralized identity verification.
+6.4. **Privacy-Preserving Attestation Workflow:** An interface for preparing biometric witness inputs and invoking an off-chain Noir/Nargo proving process, exploring the use of zero-knowledge techniques in decentralized identity verification.
 
-    6.5. **Human-Level Identity Resolution for Decentralized Markets:** A broader architectural proposal for associating multiple pseudonymous wallet identities with unique human participants, with potential applications in measuring decentralized market concentration, participant distribution, and large-holder behaviour.
+6.5. **Human-Level Identity Resolution for Decentralized Markets:** A broader architectural proposal for associating multiple pseudonymous wallet identities with unique human participants, with potential applications in measuring decentralized market concentration, participant distribution, and large-holder behaviour.
+
+---
