@@ -1,10 +1,10 @@
 ---
 layout: page
-title: project 1
-description: with background image
+title: Decentralized Biometric Identity (DID) Framework
+description: A privacy-preserving decentralized identity framework integrating FaceNet-based biometric verification, cryptographic identity tokens, zero-knowledge proofs, and threshold-based key recovery, alongside neural-network-based fraud detection.
 img: assets/img/12.jpg
 importance: 1
-category: work-computational-research
+category: computational-research
 related_publications: true
 ---
 
