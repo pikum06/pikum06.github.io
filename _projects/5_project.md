@@ -167,6 +167,8 @@ $$
 
 The resulting score represents the output of a deterministic adjustment rule. It is not an estimated optimal hedge ratio, a calibrated portfolio allocation, or a demonstrated measure of realized risk reduction.
 
+---
+
 ## 4. System Architecture
 
 The computational architecture is organized into three sequential layers.
@@ -193,6 +195,8 @@ The implementation therefore connects two independently processed datasets at th
 
 ![Behavioral–Microstructure Matching Engine System Architecture]({{ '/assets/img/mermaid-diagram-micro.png' | relative_url }})
 
+---
+
 ## 5. Results and Analysis
 
 The project generates descriptive visualizations for the demographic and market datasets, together with outputs from the prototype matching architecture.
@@ -203,25 +207,25 @@ The following figures highlight the main analytical components.
 
 The joint age–income density plot illustrates the distribution of personal income across age observations in the ACS dataset. It provides descriptive context for the demographic component of the framework.
 
-![Joint Distribution of Age and Income](../outcomes/graphs/income_age_density.png)
+![Joint Distribution of Age and Income](https://raw.githubusercontent.com/pikum06/behavioral-microstructure-matching-engine/main/outcomes/graphs/income_age_density.png)
 
 ### 5.2 Income Inequality: Lorenz Curve
 
 The Lorenz curve summarizes the distribution of non-negative personal income observations relative to the line of equality. The associated Gini coefficient is computed from the plotted cumulative income distribution.
 
-![Lorenz Curve and Income Inequality](../outcomes/graphs/lorenz_curve.png)
+![Lorenz Curve and Income Inequality](https://raw.githubusercontent.com/pikum06/behavioral-microstructure-matching-engine/main/outcomes/graphs/lorenz%20curve.png)
 
 ### 5.3 Intraday Price Dynamics: Weighted Average Price
 
 The WAP time-series visualization illustrates price variation across the observed seconds within a representative stock and time bucket.
 
-![Optiver WAP Time Series](../outcomes/graphs/wap_time_series.png)
+![Optiver WAP Time Series](https://raw.githubusercontent.com/pikum06/behavioral-microstructure-matching-engine/main/outcomes/graphs/wap%20time%20series.png)
 
 ### 5.4 Short-Horizon Market Volatility
 
 The rolling-volatility analysis examines variation in short-horizon return dispersion across market observations. The five-observation rolling window provides the volatility input used in the prototype matching mechanism.
 
-![Optiver Rolling Volatility](../outcomes/graphs/volatility_time_series.png)
+![Optiver Rolling Volatility](https://raw.githubusercontent.com/pikum06/behavioral-microstructure-matching-engine/main/outcomes/graphs/volatility%20clustering%20time%20series.png)
 
 ### 5.5 Behavioral–Market Matching Matrix
 
@@ -229,7 +233,9 @@ The matching matrix is the central output of the proposed architecture. It maps 
 
 The matrix illustrates how the deterministic rule changes its output across combinations of behavioral and market inputs. It is a visualization of the proposed mechanism, rather than evidence of empirically optimized or realized hedge performance.
 
-![Behavioral–Microstructure Matching Matrix](../outcomes/graphs/REPLACE_WITH_MATCHING_MATRIX_FILENAME.png)
+![Behavioral–Microstructure Matching Matrix](https://raw.githubusercontent.com/pikum06/behavioral-microstructure-matching-engine/main/outcomes/graphs/matching_matrix.png)
+
+---
 
 ## 6. Research Observations
 
