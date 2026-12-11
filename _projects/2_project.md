@@ -125,32 +125,26 @@ A simulated bank-run environment evaluates the liquidity implications of fixed a
 The withdrawal-pressure function is defined as:
 
 $$
-W_t = W_0(1+10D_t)
+W_t = W_0(1 + 10D_t)
 $$
 
-where $W_0$ represents the baseline withdrawal pressure, configured at \$5,000.
+where $W_0$ represents the baseline withdrawal pressure, configured at $5,000$.
 
 The standard-fee vault balance evolves according to:
 
 $$
-V_t^{standard}
-=
-V_{t-1}^{standard}
--
-W_t(1-f_0)
+V_t^{\text{standard}} =
+V_{t-1}^{\text{standard}} - W_t(1-f_0)
 $$
 
 The BVI-adjusted vault balance evolves according to:
 
 $$
-V_t^{BVI}
-=
-V_{t-1}^{BVI}
--
-W_t(1-f_t^{BVI})
+V_t^{\text{BVI}} =
+V_{t-1}^{\text{BVI}} - W_t(1-f_t^{\text{BVI}})
 $$
 
-Both simulations begin with an initial liquidity reserve of \$1,000,000.
+Both simulations begin with an initial liquidity reserve of $1,000,000$.
 
 The resulting trajectories are compared to examine how the dynamic fee mechanism affects simulated liquidity depletion during the historical market-stress period.
 
@@ -167,31 +161,11 @@ The framework is organized into four principal layers:
 
 ### System Architecture Diagram
 
-```mermaid
-flowchart TD
-    A["TerraUSD Price & Volume Data"] --> C["Data Synchronization"]
-    B["Crypto Fear & Greed Index"] --> C
+The architecture below illustrates the data ingestion, behavioral signal processing, market-stress classification, quantitative analytics, and BVI-driven stablecoin stabilization components.
 
-    C --> D["Behavioral Volatility Engine"]
-    D --> E["Peg Deviation"]
-    D --> F["Normalized Fear Factor"]
-    E --> G["BVI Computation"]
-    F --> G
-    G --> H["Trauma Multiplier"]
-    H --> I["Behavioral Volatility Index"]
+![BVI-Driven Stablecoin Architecture]({{ '/assets/img/bvi-model.png' | relative_url }})
 
-    I --> J["Dynamic Withdrawal-Fee Model"]
-    I --> K["Historical BVI Analysis"]
-
-    J --> L["Bank-Run Simulation"]
-    L --> M["Fixed-Fee Vault"]
-    L --> N["BVI-Adjusted Vault"]
-
-    I --> O["Solana Anchor Protocol Integration"]
-    O --> P["Proposed On-Chain Risk Controls"]
-```
-
-The Python research pipeline implements the data synchronization, BVI computation, visualization, and simulated solvency comparison. The Solana Anchor component represents the intended protocol-integration layer described in the repository architecture.
+---
 
 ## 5. Results and Analysis
 
@@ -205,7 +179,7 @@ The BVI responds to both price deviations and changes in the Fear & Greed Index.
 
 The visualization provides a historical view of how the proposed behavioral stress measure evolves alongside the deterioration of the stablecoin peg.
 
-![BVI Response During Market Trauma]({{ '/assets/img/stablecoin/bvi_trauma_analysis.png' | relative_url }})
+![BVI Trauma Analysis](https://raw.githubusercontent.com/pikum06/risk-adaptive-stablecoin-bvi-demo/main/results/graphs/bvi_trauma_analysis.png)
 
 ### 5.2 Vault Solvency: Fixed-Fee vs. BVI-Adjusted Mechanism
 
@@ -217,7 +191,7 @@ Under the specified simulation assumptions, the BVI-adjusted mechanism produces 
 
 This comparison illustrates the potential role of sentiment-sensitive fee adjustments in moderating modeled withdrawal pressure during a systemic market-stress episode.
 
-![Vault Solvency: Behavioral Resistance vs. Standard Bank Run]({{ '/assets/img/stablecoin/trauma_solvency_test.png' | relative_url }})
+![Trauma Solvency Test](https://raw.githubusercontent.com/pikum06/risk-adaptive-stablecoin-bvi-demo/main/results/graphs/trauma_solvency_test.png)
 
 *The results are generated from a historical-data-driven simulation. They represent model-implied liquidity trajectories rather than observed protocol reserves or a demonstrated prevention of the TerraUSD collapse.*
 
