@@ -129,6 +129,10 @@ The framework is organized into three principal layers: contract analysis, struc
 
 The public repository contains the demonstration scanner, sample Solidity contract, connectivity test, and registry project structure. The advanced graph-extraction engine, GNN training pipeline, and registry implementation are maintained separately.
 
+The following diagram illustrates the proposed architecture of the smart-contract auditing framework.
+
+![GNN Smart Contract Auditor Architecture]({{ '/assets/img/mermaid-diagram-gnn.png' | relative_url }})
+
 ## 5. Implementation and Demonstration
 
 The public demonstration repository provides an initial implementation of the security-assessment workflow.
