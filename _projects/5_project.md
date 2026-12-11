@@ -92,8 +92,8 @@ $$
 Short-horizon volatility is estimated using a rolling standard deviation over five observations:
 
 $$
-sigma_t =
-\operatorname{StdDev}(r_{t-4},\ldots,r_t)
+\sigma_t =
+\text{StdDev}(r_{t-4},\ldots,r_t)
 $$
 
 The resulting measures are used to examine intraday price trajectories, return distributions, volatility distributions, and the relationship between current volatility and subsequent absolute returns.
