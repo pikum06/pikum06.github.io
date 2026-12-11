@@ -853,3 +853,76 @@
     visibility: visible;
   }
 }
+
+/* =========================================
+   CUSTOM PROJECT PAGE STYLING
+   Temporary test in gh-pages branch
+   ========================================= */
+
+/* Improve project page content width */
+.post {
+  max-width: 1050px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Responsive project images and diagrams */
+.post img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+  border-radius: 8px;
+}
+
+/* Prevent exceptionally large diagrams */
+.post img[src*="mermaid"],
+.post img[src*="architecture"] {
+  max-height: 720px;
+  object-fit: contain;
+}
+
+/* Improve spacing around project headings */
+.post h2 {
+  margin-top: 2.2rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+}
+
+.post h3 {
+  margin-top: 1.6rem;
+  margin-bottom: 0.7rem;
+}
+
+/* Improve paragraph readability */
+.post p {
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+/* Repository link styling */
+.post a.repository-link {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.post a.repository-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .post {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .post img {
+    margin: 1rem auto;
+    border-radius: 5px;
+  }
+
+  .post h2 {
+    margin-top: 1.7rem;
+  }
+}
