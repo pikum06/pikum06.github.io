@@ -5,6 +5,7 @@ description: A prototype auditing framework for Solana smart contracts that conv
 img: assets/img/gnn.jpg
 importance: 3
 category: computational-research
+repository: https://github.com/pikum06/gnn-smart-contract-auditor-demo
 ---
 
 ## 1. Project Overview
