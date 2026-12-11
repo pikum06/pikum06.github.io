@@ -6,14 +6,6 @@ img: assets/img/mic.jpg
 importance: 1
 category: finance-econometrics
 ---
----
-layout: page
-title: "Behavioral–Microstructure Matching Engine"
-description: "A computational framework combining demographic-based behavioral proxies with high-frequency market microstructure measures to explore adaptive risk adjustment."
-img: assets/img/project_placeholder.png
-importance: 1
-category: Finance & Econometrics
----
 
 ## 1. Project Overview
 
@@ -100,7 +92,7 @@ $$
 Short-horizon volatility is estimated using a rolling standard deviation over five observations:
 
 $$
-\sigma_t =
+sigma_t =
 \operatorname{StdDev}(r_{t-4},\ldots,r_t)
 $$
 
