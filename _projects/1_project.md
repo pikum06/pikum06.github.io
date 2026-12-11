@@ -5,7 +5,7 @@ description: A privacy-preserving decentralized identity framework integrating F
 img: assets/img/did.jpg
 importance: 1
 category: computational-research
-related_publications: true
+repository: https://github.com/pikum06/biometric-did-engine
 ---
 
 ## Project Overview
