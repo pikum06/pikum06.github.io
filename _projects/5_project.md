@@ -213,19 +213,19 @@ The joint age–income density plot illustrates the distribution of personal inc
 
 The Lorenz curve summarizes the distribution of non-negative personal income observations relative to the line of equality. The associated Gini coefficient is computed from the plotted cumulative income distribution.
 
-![Lorenz Curve and Income Inequality](https://raw.githubusercontent.com/pikum06/behavioral-microstructure-matching-engine/main/outcomes/graphs/lorenz%20curve.png)
+![Lorenz Curve and Income Inequality](https://github.com/pikum06/behavioral-microstructure-matching-engine/blob/main/outcomes/graphs/lorenz%20curve.png?raw=true)
 
 ### 5.3 Intraday Price Dynamics: Weighted Average Price
 
 The WAP time-series visualization illustrates price variation across the observed seconds within a representative stock and time bucket.
 
-![Optiver WAP Time Series](https://raw.githubusercontent.com/pikum06/behavioral-microstructure-matching-engine/main/outcomes/graphs/wap%20time%20series.png)
+![Optiver WAP Time Series](https://github.com/pikum06/behavioral-microstructure-matching-engine/blob/main/outcomes/graphs/wap%20time%20series.png?raw=true)
 
 ### 5.4 Short-Horizon Market Volatility
 
 The rolling-volatility analysis examines variation in short-horizon return dispersion across market observations. The five-observation rolling window provides the volatility input used in the prototype matching mechanism.
 
-![Optiver Rolling Volatility](https://raw.githubusercontent.com/pikum06/behavioral-microstructure-matching-engine/main/outcomes/graphs/volatility%20clustering%20time%20series.png)
+![Optiver Rolling Volatility](https://github.com/pikum06/behavioral-microstructure-matching-engine/blob/main/outcomes/graphs/volatility%20clustering%20time%20series.png?raw=true)
 
 ### 5.5 Behavioral–Market Matching Matrix
 
