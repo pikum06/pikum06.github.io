@@ -199,6 +199,8 @@ The computational architecture is organized into three sequential layers.
 
 The implementation therefore connects two independently processed datasets at the feature and function level. It does not construct an empirically joined individual-level ACS–Optiver panel or establish that a particular demographic record corresponds to a particular market participant.
 
+![Behavioral–Microstructure Matching Engine System Architecture]({{ '/assets/img/mermaid-diagram-micro.png' | relative_url }})
+
 ## 5. Results and Analysis
 
 The project generates descriptive visualizations for the demographic and market datasets, together with outputs from the prototype matching architecture.
