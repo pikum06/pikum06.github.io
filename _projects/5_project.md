@@ -5,6 +5,7 @@ description: A computational framework integrating high-frequency market microst
 img: assets/img/mic.jpg
 importance: 1
 category: finance-econometrics
+repository: https://github.com/pikum06/behavioral-microstructure-matching-engine
 ---
 
 ## 1. Project Overview
