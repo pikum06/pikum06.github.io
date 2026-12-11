@@ -96,9 +96,11 @@ $$
 
 where:
 
-- $P_t$ denotes the market-panic indicator.
-- $\sigma_{BTC,30d,t}$ denotes the 30-day rolling Bitcoin volatility.
-- $\overline{\sigma}_{BTC,30d}$ denotes its sample mean.
+| Symbol | Description |
+|:---|:---|
+| $P_t$ | Market-panic indicator. |
+| $\sigma_{\mathrm{BTC},30d,t}$ | 30-day rolling Bitcoin volatility at time $t$. |
+| $\overline{\sigma}_{\mathrm{BTC},30d}$ | Sample mean of the 30-day rolling Bitcoin volatility. |
 
 This classification provides a simple market-regime indicator for examining how external volatility conditions can interact with the proposed biological circuit-breaker mechanism.
 
@@ -212,7 +214,7 @@ The final analysis visualization illustrates the evolution of the market-panic i
 
 The figure provides a visual representation of the system's predefined risk states and the associated leverage restrictions. It helps demonstrate how the proposed framework can translate changes in input conditions into different portfolio exposure limits.
 
-![Biological Circuit Breaker Analysis]({{ '/assets/img/hrsp/final_analysis.png' | relative_url }})
+![Biological Circuit Breaker Analysis](https://raw.githubusercontent.com/pikum06/hormone-responsive-smart-portfolio/main/outcomes/graphs/final_analysis.png)
 
 ### 5.2 Experience and Sensitivity Decay
 
@@ -220,7 +222,7 @@ The experience-decay visualization explores how alternative decay parameters can
 
 The figure is a conceptual extension of the broader framework, illustrating how a time-dependent risk-sensitivity specification could be incorporated into a more personalized portfolio-control mechanism.
 
-![Experience and Sensitivity Decay]({{ '/assets/img/hrsp/graph_2_experience_decay.png' | relative_url }})
+![Experience and Sensitivity Decay](https://raw.githubusercontent.com/pikum06/hormone-responsive-smart-portfolio/main/outcomes/graphs/graph_2_experience_decay.png)
 
 ### 5.3 Interactive Portfolio Risk Monitoring
 
@@ -236,9 +238,9 @@ It includes:
 
 The interface includes separate nominal and panic-state visualizations to demonstrate how the control settings change under different operating conditions.
 
-![Nominal Portfolio State]({{ '/assets/img/hrsp/panic_nominal.png' | relative_url }})
+![Nominal Portfolio State](https://raw.githubusercontent.com/pikum06/hormone-responsive-smart-portfolio/main/outcomes/graphs/panic_active.png)
 
-![Active Biological Circuit Breaker State]({{ '/assets/img/hrsp/panic_active.png' | relative_url }})
+![Active Biological Circuit Breaker State](https://raw.githubusercontent.com/pikum06/hormone-responsive-smart-portfolio/main/outcomes/graphs/panic_nominal.png)
 
 ---
 
