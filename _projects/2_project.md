@@ -5,6 +5,7 @@ description: A behavioral risk-adaptive stablecoin protocol using a Behavioral V
 img: assets/img/bvi.jpg
 importance: 2
 category: computational-research
+repository: https://github.com/pikum06/risk-adaptive-stablecoin-bvi-demo
 ---
 
 ## 1. Project Overview
