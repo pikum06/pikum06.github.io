@@ -86,10 +86,13 @@ The implemented market-stress classification uses Bitcoin's 30-day rolling volat
 
 A market-panic indicator is constructed by comparing the rolling volatility observation with its sample mean:
 
-$P_t = \begin{cases}
-1, & \text{if } \sigma_{BTC,30d,t} > \overline{\sigma}_{BTC,30d} \\
-0, & \text{otherwise}
-\end{cases}$
+$$
+P_t = \mathbf{1}\left(
+\sigma_{\mathrm{BTC},30d,t}
+>
+\overline{\sigma}_{\mathrm{BTC},30d}
+\right)
+$$
 
 where:
 
@@ -105,15 +108,26 @@ The central component of the framework is a rule-based leverage-control mechanis
 
 The leverage multiplier is defined as:
 
-$m(B_t) = \begin{cases}
-1.0, & \text{No stress} \\
-0.5, & \text{Interruption} \\
-0.1, & \text{Time pressure}
-\end{cases}$
+$$
+m(B_t) = 1.0
+\qquad \text{for No Stress}
+$$
+
+$$
+m(B_t) = 0.5
+\qquad \text{for Interruption}
+$$
+
+$$
+m(B_t) = 0.1
+\qquad \text{for Time Pressure}
+$$
 
 The implemented backtest uses a baseline intended leverage of 10x. Executed leverage is therefore calculated as:
 
-$L_t = L_{\max} \times m(B_t)$
+$$
+L_t = L_{\max} \times m(B_t)
+$$
 
 where:
 
@@ -178,65 +192,9 @@ The final layer consists of visualization modules and a Streamlit-based interfac
 
 ### System Architecture Diagram
 
-```mermaid
-flowchart TD
+The following diagram illustrates the complete processing pipeline, from physiological and market-data ingestion to adaptive leverage control, portfolio simulation, and interactive monitoring.
 
-    subgraph INPUT["1. Telemetry Ingestion"]
-        A["SWELL HRV Dataset<br/>RMSSD · MEAN_RR · Condition"]
-        B["Market Stress Dataset<br/>BTC · SPY · VIX · Macro Indicators"]
-    end
-
-    subgraph PROCESS["2. Signal Processing"]
-        C["bio_processor.py<br/>Physiological Condition Mapping"]
-        D["market_analyzer.py<br/>30-Day BTC Volatility"]
-        E["Processed Biological Signals<br/>Leverage Multipliers"]
-        F["Processed Market Signals<br/>Market-Panic Indicator"]
-        A --> C --> E
-        B --> D --> F
-    end
-
-    subgraph ANALYTICS["3. Quantitative Analytics"]
-        G["correlation.py"]
-        H["cortisol_beta.py"]
-        I["analyzer.py"]
-        J["rolling_prediction.py"]
-        E --> G
-        E --> H
-        F --> G
-        F --> H
-        F --> I
-        E --> J
-    end
-
-    subgraph CORE["4. Biological Circuit Breaker"]
-        K["hormone.py<br/>Leverage-Control Logic"]
-        L["loss_mitigation.py<br/>Scenario Analysis"]
-        M["backtest_engine.py<br/>Portfolio Simulation"]
-        E --> K
-        F --> K
-        G --> K
-        H --> K
-        I --> K
-        J --> K
-        K --> L
-        K --> M
-        M --> N[("Backtest Results")]
-        K --> O[("Transaction Logs")]
-    end
-
-    subgraph OUTPUT["5. Visualization and Monitoring"]
-        P["graph_1.py<br/>Avoided-Loss Scenarios"]
-        Q["graph_2.py<br/>Experience-Decay Model"]
-        R["graph_3.py<br/>Slippage-Adjusted Yield"]
-        S["Streamlit Dashboard<br/>Interactive Risk Monitoring"]
-        N --> P
-        N --> Q
-        N --> R
-        N --> S
-        O --> S
-        K --> S
-    end
-```
+![Hormone-Responsive Smart Portfolios System Architecture]({{ '/assets/img/biological_circuit.png' | relative_url }})
 
 *The diagram represents the intended analytical workflow. The current backtest pairs randomly sampled physiological records with the first available market observations by row position rather than matching them through a shared timestamp. The architecture is therefore a prototype workflow, not a synchronized live biometric trading system.*
 
