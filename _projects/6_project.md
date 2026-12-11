@@ -5,6 +5,7 @@ description: A physiology-informed portfolio risk-management framework that uses
 img: assets/img/bio.jpg
 importance: 2
 category: finance-econometrics
+repository: https://github.com/pikum06/hormone-responsive-smart-portfolio
 ---
 
 ## 1. Project Overview
