@@ -35,9 +35,6 @@ nav: false
 ## Education
 
 
-## Academic Affiliation
-
-
 ### Massachusetts Institute of Technology
 *MIT Sloan School of Management | Spring 2027*
 
