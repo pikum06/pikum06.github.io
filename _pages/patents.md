@@ -5,13 +5,20 @@ permalink: /patents/
 nav: false
 ---
 
+---
+
+
 ## International Patent Application
+
 
 ### Hardware-Enclave Biometric Salt Generator and Risk-Adaptive Deterministic Cross-Chain Identity Engine
 
+
 **Application Number:** PCT/IB2026/058453
 
+
 **Filing Date:** 10 August 2026
+
 
 - Conceived a hardware-bound biometric identity architecture using HMAC-SHA256-based salting to derive a unified master cryptographic salt from biometric feature data and a device-specific identifier.
 - Designed a purpose-separated cross-chain key-derivation framework to generate deterministic, blockchain-specific cryptographic key material while reducing address linkability across public ledgers.
