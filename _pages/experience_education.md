@@ -5,7 +5,11 @@ permalink: /experience-education/
 nav: false
 ---
 
+---
+
+
 ## Research Experience
+
 
 ### Independent Researcher
 *October 2023 – Present*
@@ -13,7 +17,10 @@ nav: false
 - Conduct independent research in quantitative and behavioral finance, financial market microstructure, household finance, and digital financial markets.
 - Develop theoretical and computational frameworks to investigate risk-taking, financial decision-making, market dynamics, and financial risk using large-scale datasets.
 
+
+
 ## Professional Experience
+
 
 ### Assistant System Analyst — Tata Consultancy Services Limited
 *July 2022 – October 2023*
@@ -24,14 +31,18 @@ nav: false
 
 ---
 
+
 ## Education
 
+
 ## Academic Affiliation
+
 
 ### Massachusetts Institute of Technology
 *MIT Sloan School of Management | Spring 2027*
 
 Incoming Visiting Fellow.
+
 
 ### Amity University
 *Noida, Uttar Pradesh, India | August 2017 – November 2022*
