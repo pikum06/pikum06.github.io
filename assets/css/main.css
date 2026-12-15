@@ -836,46 +836,62 @@ select:focus {
     }
 }
 
-/* ==========================================
-   PROJECT PAGE — RESPONSIVE IMAGE FIXES
-   ========================================== */
 
-/* Prevent project content from overflowing */
+/* =========================================================
+   PROJECT DETAIL PAGES — IMAGE & DIAGRAM RESPONSIVENESS
+   Applies consistently across all five research projects
+   ========================================================= */
+
+/* Prevent content and image wrappers from overflowing */
 .post article,
-.post-content {
-    max-width: 100%;
+.post-content,
+.post-content p,
+.post-content figure,
+.post-content picture {
     min-width: 0;
+    max-width: 100%;
 }
 
-/* Make all project images responsive */
+/* Standardize project images and diagrams */
 .post-content img {
     display: block;
+    width: 100% !important;
     max-width: 100% !important;
     height: auto !important;
-    margin: 1.5rem auto;
     object-fit: contain;
+    margin: 1.5rem auto;
 }
 
-/* Keep images and diagrams within article width */
-.post-content p img,
-.post-content figure img {
-    width: auto;
-    max-width: 100% !important;
-    height: auto !important;
+/* Keep figure containers aligned */
+.post-content figure,
+.post-content picture {
+    display: block;
+    width: 100%;
+    margin: 1.5rem auto;
 }
 
-/* Prevent oversized embedded content */
+/* Keep captions neat and readable */
+.post-content figcaption {
+    text-align: center;
+    font-size: 0.88rem;
+    margin-top: 0.6rem;
+}
+
+/* Prevent embedded media from exceeding the article width */
 .post-content iframe,
 .post-content video {
     display: block;
+    width: 100%;
     max-width: 100%;
     margin: 1.5rem auto;
 }
 
-/* Responsive layout on smaller screens */
+/* Smaller screens */
 @media (max-width: 768px) {
     .post-content img {
-        width: 100%;
+        width: 100% !important;
+        max-width: 100% !important;
         height: auto !important;
     }
 }
+
