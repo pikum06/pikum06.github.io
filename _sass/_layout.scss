@@ -1,0 +1,124 @@
+/******************************************************************************
+ * Content
+ ******************************************************************************/
+
+@use "variables" as v;
+
+body {
+  padding-bottom: 70px;
+  color: var(--global-text-color);
+  background-color: var(--global-bg-color);
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    scroll-margin-top: 66px;
+  }
+}
+
+body.fixed-top-nav {
+  // Add some padding for the nav-bar.
+  padding-top: 57px;
+}
+
+body.sticky-bottom-footer {
+  // Remove padding below footer.
+  padding-bottom: 0;
+}
+
+.container {
+  max-width: v.$max-content-width;
+}
+
+// Profile
+.profile {
+  img {
+    width: 100%;
+  }
+}
+
+// Content layout uses Bootstrap's grid system with responsive columns
+// Main content flows naturally through container-mt-5 and Bootstrap grid classes
+// See _layouts/default.liquid and _includes/projects.liquid for examples
+
+/******************************************************************************
+ * Publications
+ ******************************************************************************/
+
+// Publications layout is defined in _includes/bib_search.liquid
+// Uses jekyll-scholar for BibTeX parsing and Bootstrap cards for display
+
+/*****************************************************************************
+* Projects
+*****************************************************************************/
+
+// TODO: redefine projects layout.
+
+
+/******************************************************************************
+ * Local academic-site refinements
+ ******************************************************************************/
+
+.container {
+  width: min(100% - 2rem, v.$max-content-width);
+}
+
+#main-content {
+  padding-top: 0.35rem;
+}
+
+.profile {
+  img {
+    border-radius: 0.45rem;
+  }
+}
+
+/* Keep long research content readable without changing its HTML structure. */
+.page-content,
+.post-content,
+article {
+  overflow-wrap: break-word;
+}
+
+/* Tables used for academic records remain readable on narrow screens. */
+.table-responsive,
+table {
+  max-width: 100%;
+}
+
+.table-responsive {
+  border-radius: 0.35rem;
+}
+
+/* Images and diagrams should scale without distorting their proportions. */
+article img,
+.page-content img,
+.post-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin: 1.5rem auto;
+}
+
+figcaption {
+  margin-top: 0.55rem;
+  color: var(--global-text-color-light);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 767.98px) {
+  .container {
+    width: min(100% - 1.25rem, v.$max-content-width);
+  }
+
+  body.fixed-top-nav {
+    padding-top: 56px;
+  }
+}
