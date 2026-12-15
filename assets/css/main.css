@@ -836,45 +836,46 @@ select:focus {
     }
 }
 
+/* ==========================================
+   PROJECT PAGE — RESPONSIVE IMAGE FIXES
+   ========================================== */
 
-/* =========================================================
-   PROJECT DETAIL PAGES — IMAGE ALIGNMENT
-   Applies across all five research projects
-   ========================================================= */
+/* Prevent project content from overflowing */
+.post article,
+.post-content {
+    max-width: 100%;
+    min-width: 0;
+}
 
-/* Keep embedded project images within the content area */
-.post article .post-content img {
+/* Make all project images responsive */
+.post-content img {
     display: block;
     max-width: 100% !important;
-    width: auto;
     height: auto !important;
+    margin: 1.5rem auto;
     object-fit: contain;
-    margin: 24px auto;
 }
 
-/* Prevent figures and image wrappers from overflowing */
-.post article .post-content figure,
-.post article .post-content picture {
+/* Keep images and diagrams within article width */
+.post-content p img,
+.post-content figure img {
+    width: auto;
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+/* Prevent oversized embedded content */
+.post-content iframe,
+.post-content video {
     display: block;
     max-width: 100%;
-    width: 100%;
-    margin: 24px auto;
+    margin: 1.5rem auto;
 }
 
-/* Keep image captions aligned */
-.post article .post-content figcaption {
-    text-align: center;
-    font-size: 0.88rem;
-    margin-top: 8px;
+/* Responsive layout on smaller screens */
+@media (max-width: 768px) {
+    .post-content img {
+        width: 100%;
+        height: auto !important;
+    }
 }
-
-/* Prevent horizontal overflow from embedded images */
-.post article .post-content {
-    min-width: 0;
-    max-width: 100%;
-}
-
-.post article {
-    min-width: 0;
-}
-
