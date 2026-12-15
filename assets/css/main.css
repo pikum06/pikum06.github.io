@@ -837,58 +837,57 @@ select:focus {
 }
 
 
+
 /* =========================================================
-   PROJECT DETAIL PAGES — IMAGE & DIAGRAM RESPONSIVENESS
-   Applies consistently across all five research projects
+   PROJECT DETAIL PAGES — IMAGE RESPONSIVENESS
+   Correct selector for the actual al-folio HTML structure
    ========================================================= */
 
-/* Prevent content and image wrappers from overflowing */
-.post article,
-.post-content,
-.post-content p,
-.post-content figure,
-.post-content picture {
+.post article {
     min-width: 0;
     max-width: 100%;
 }
 
-/* Standardize project images and diagrams */
-.post-content img {
+/* All project images */
+.post article img {
     display: block;
     width: 100% !important;
-    max-width: 100% !important;
+    max-width: 1000px !important;
     height: auto !important;
     object-fit: contain;
-    margin: 1.5rem auto;
+    margin: 24px auto;
 }
 
-/* Keep figure containers aligned */
-.post-content figure,
-.post-content picture {
-    display: block;
-    width: 100%;
-    margin: 1.5rem auto;
-}
-
-/* Keep captions neat and readable */
-.post-content figcaption {
-    text-align: center;
-    font-size: 0.88rem;
-    margin-top: 0.6rem;
-}
-
-/* Prevent embedded media from exceeding the article width */
-.post-content iframe,
-.post-content video {
+/* Image wrappers */
+.post article figure,
+.post article picture {
     display: block;
     width: 100%;
     max-width: 100%;
-    margin: 1.5rem auto;
+    margin: 24px auto;
 }
 
-/* Smaller screens */
+/* Captions */
+.post article figcaption {
+    text-align: center;
+    font-size: 0.88rem;
+    margin-top: 8px;
+}
+
+/* Embedded media */
+.post article iframe,
+.post article video {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    margin: 24px auto;
+}
+
+/* Mobile responsiveness */
 @media (max-width: 768px) {
-    .post-content img {
+    .post article img,
+    .post article iframe,
+    .post article video {
         width: 100% !important;
         max-width: 100% !important;
         height: auto !important;
