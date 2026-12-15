@@ -802,9 +802,9 @@ select:focus {
 .post article:has(> .col > a > .card) .card-img-top {
     display: block;
     width: 100%;
-    height: 220px !important;
+    height: 290px !important;
     object-fit: contain !important;
-    padding: 8px;
+    padding: 6px;
     background: var(--global-card-bg-color);
 }
 
@@ -832,7 +832,7 @@ select:focus {
     }
 
     .post article:has(> .col > a > .card) .card-img-top {
-        height: 220px !important;
+        height: 260px !important;
     }
 }
 
