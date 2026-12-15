@@ -836,3 +836,45 @@ select:focus {
     }
 }
 
+
+/* =========================================================
+   PROJECT DETAIL PAGES — IMAGE ALIGNMENT
+   Applies across all five research projects
+   ========================================================= */
+
+/* Keep embedded project images within the content area */
+.post article .post-content img {
+    display: block;
+    max-width: 100% !important;
+    width: auto;
+    height: auto !important;
+    object-fit: contain;
+    margin: 24px auto;
+}
+
+/* Prevent figures and image wrappers from overflowing */
+.post article .post-content figure,
+.post article .post-content picture {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    margin: 24px auto;
+}
+
+/* Keep image captions aligned */
+.post article .post-content figcaption {
+    text-align: center;
+    font-size: 0.88rem;
+    margin-top: 8px;
+}
+
+/* Prevent horizontal overflow from embedded images */
+.post article .post-content {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.post article {
+    min-width: 0;
+}
+
