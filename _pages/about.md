@@ -39,6 +39,8 @@ He holds a dual degree comprising a Bachelor of Technology (Honours) in Computer
 
 ## Research Interests
 
+<div class="research-interests-grid">
+
 ### Financial Markets & Market Microstructure
 
 Financial market microstructure, investor behavior, behavioral finance, market risk, volatility and asset-price dynamics.
@@ -58,6 +60,8 @@ Health insurance, healthcare incentives, value-based pricing, precision capitati
 ### Computational Finance, Econometrics & Machine Learning
 
 Quantitative modeling, GARCH and time-series analysis, statistical methods, machine learning and computational approaches to financial and economic systems.
+
+</div>
 
 ---
 
