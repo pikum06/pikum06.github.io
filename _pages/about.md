@@ -41,25 +41,30 @@ He holds a dual degree comprising a Bachelor of Technology (Honours) in Computer
 
 <div class="research-interests-grid">
 
-### Financial Markets & Market Microstructure
+  <div class="research-interest-card">
+    <h3>Financial Markets &amp; Market Microstructure</h3>
+    <p>Financial market microstructure, investor behavior, behavioral finance, market risk, volatility and asset-price dynamics.</p>
+  </div>
 
-Financial market microstructure, investor behavior, behavioral finance, market risk, volatility and asset-price dynamics.
+  <div class="research-interest-card">
+    <h3>Household Finance &amp; Real Estate Economics</h3>
+    <p>Mortgage finance, default risk, mortgage option exercise, housing-market dynamics, price transparency and digital search frictions.</p>
+  </div>
 
-### Household Finance & Real Estate Economics
+  <div class="research-interest-card">
+    <h3>Digital Finance &amp; Decentralized Finance</h3>
+    <p>Financial technology, digital payments, cryptocurrency, blockchain-based financial systems, decentralized finance and protocol stability.</p>
+  </div>
 
-Mortgage finance, default risk, mortgage option exercise, housing-market dynamics, price transparency and digital search frictions.
+  <div class="research-interest-card">
+    <h3>Healthcare Economics &amp; Finance</h3>
+    <p>Health insurance, healthcare incentives, value-based pricing, precision capitation, payment mechanisms and resource allocation.</p>
+  </div>
 
-### Digital Finance & Decentralized Finance
-
-Financial technology, digital payments, cryptocurrency, blockchain-based financial systems, decentralized finance and protocol stability.
-
-### Healthcare Economics & Finance
-
-Health insurance, healthcare incentives, value-based pricing, precision capitation, payment mechanisms and resource allocation.
-
-### Computational Finance, Econometrics & Machine Learning
-
-Quantitative modeling, GARCH and time-series analysis, statistical methods, machine learning and computational approaches to financial and economic systems.
+  <div class="research-interest-card">
+    <h3>Computational Finance, Econometrics &amp; Machine Learning</h3>
+    <p>Quantitative modeling, GARCH and time-series analysis, statistical methods, machine learning and computational approaches to financial and economic systems.</p>
+  </div>
 
 </div>
 
