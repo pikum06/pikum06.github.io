@@ -8,6 +8,15 @@ category: computational-research
 repository: https://github.com/pikum06/gnn-smart-contract-auditor-demo
 ---
 
+{% if page.repository %}
+<p class="project-repository-link">
+  <a href="{{ page.repository }}" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-github"></i> View Source Code on GitHub
+  </a>
+</p>
+{% endif %}
+
+
 ## 1. Project Overview
 
 Smart contracts are fundamental to decentralized finance (DeFi), enabling automated financial transactions, lending, asset management, and other blockchain-based applications. However, vulnerabilities in contract logic, privileged access mechanisms, and external interactions can expose users to substantial financial risks.
