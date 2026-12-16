@@ -8,6 +8,14 @@ category: finance-econometrics
 repository: https://github.com/pikum06/behavioral-microstructure-matching-engine
 ---
 
+{% if page.repository %}
+<p class="project-repository-link">
+  <a href="{{ page.repository }}" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-github"></i> View Source Code on GitHub
+  </a>
+</p>
+{% endif %}
+ 
 ## 1. Project Overview
 
 The **Behavioral–Microstructure Matching Engine** is a computational research project exploring how differences in demographic characteristics and potential behavioral heterogeneity can be represented alongside high-frequency financial market dynamics within a unified risk-adjustment framework.
