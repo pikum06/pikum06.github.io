@@ -176,3 +176,16 @@ The principal contributions are:
 6.5. **Human-Level Identity Resolution for Decentralized Markets:** A broader architectural proposal for associating multiple pseudonymous wallet identities with unique human participants, with potential applications in measuring decentralized market concentration, participant distribution, and large-holder behaviour.
 
 ---
+
+### Hackathon Participation
+
+**Colosseum — Crypto World's Fair (Fall 2026)**  
+Submitted *Biometric DID Engine*, an open-source hardware-enclosed biometric key derivation framework, in the Security Tools category.
+
+The submission explored privacy-preserving biometric identity verification using Trusted Execution Environments, deterministic key derivation, and Solana/EVM integration.
+
+- **Event:** Crypto World's Fair, Fall 2026
+- **Platform:** Colosseum
+- **Category:** Security Tools
+- **Project:** [Biometric DID Engine](https://github.com/pikum06/biometric-did-engine)
+- **Submission:** [View submission](https://colosseum.com/arena/projects/13661/submission)
