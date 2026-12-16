@@ -8,6 +8,16 @@ category: computational-research
 repository: https://github.com/pikum06/risk-adaptive-stablecoin-bvi-demo
 ---
 
+
+{% if page.repository %}
+<p class="project-repository-link">
+  <a href="{{ page.repository }}" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-github"></i> View Source Code on GitHub
+  </a>
+</p>
+{% endif %}
+
+
 ## 1. Project Overview
 
 Stablecoin stability depends not only on underlying asset valuations and market liquidity, but also on the collective behavior of market participants. During periods of extreme uncertainty, fear-driven selling, redemption pressure, and deteriorating confidence can accelerate liquidity outflows and destabilize the peg.
