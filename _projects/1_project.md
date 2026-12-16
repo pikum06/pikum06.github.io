@@ -8,6 +8,16 @@ category: computational-research
 repository: https://github.com/pikum06/biometric-did-engine
 ---
 
+
+{% if page.repository %}
+<p class="project-repository-link">
+  <a href="{{ page.repository }}" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-github"></i> View Source Code on GitHub
+  </a>
+</p>
+{% endif %}
+
+
 ## Project Overview
 
 Decentralized blockchain networks enable individuals to participate in financial ecosystems through pseudonymous wallet addresses. However, the absence of reliable human-level identity verification creates a fundamental challenge: a single individual can control multiple wallets, making it difficult to distinguish unique market participants from entities operating through several pseudonymous identities.
