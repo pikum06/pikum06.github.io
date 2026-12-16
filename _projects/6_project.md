@@ -8,6 +8,15 @@ category: finance-econometrics
 repository: https://github.com/pikum06/hormone-responsive-smart-portfolio
 ---
 
+{% if page.repository %}
+<p class="project-repository-link">
+  <a href="{{ page.repository }}" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-github"></i> View Source Code on GitHub
+  </a>
+</p>
+{% endif %}
+
+
 ## 1. Project Overview
 
 Financial decision-making is influenced not only by market conditions but also by the physiological state of the individual making investment decisions. Changes in physiological stress and autonomic activity may affect risk perception, confidence, and responses to financial uncertainty. However, conventional trading and portfolio-management systems primarily rely on market-based indicators, such as price movements, volatility, and liquidity, while generally excluding the investor's physiological condition from risk-control decisions.
